@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Account</title>
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+}
+.container {
+    width: 90%;
+    max-width: 540px;
+    margin: auto;
+}
+h1 {
+    font-family: Georgia;
+    font-size: 40px;
+}
+input, select {
+    width: 100%;
+    padding: 22px 15px;
+    margin: 10px 0;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    font-size: 18px;
+    box-sizing: border-box;
+}
+a {
+    color: red;
+}
+.date {
+    display: flex;
+    gap: 10px;
+}
+.date select {
+    width: 33.33%;
+}
+button {
+    background: red;
+    color: white;
+    padding: 15px;
+    width: 100%;
+    border: none;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Create An Account</h1>
+<p>Join for FREE and become part of United's global fan community to enjoy exclusive content, perks & rewards.</p>
+<p>Already a member? <a href="#">Log In</a></p>
+
+<form>
+<input type="text" placeholder="First Name">
+<input type="text" placeholder="Surname">
+<input type="email" placeholder="Email Address">
+<input type="email" placeholder="Confirm Email Address">
+<input type="password" placeholder="Password">
+<input type="password" placeholder="Confirm Password">
+
+<select>
+<option>Country</option>
+<option>Thailand</option>
+</select>
+
+<p align="left">Date of Birth</p>
+<div class="date">
+<select><option>Day</option></select>
+<select><option>Month</option></select>
+<select><option>Year</option></select>
+</div>
+
+<button>Create Account</button>
+</form>
+
+</div>
+</body>
+</html>
